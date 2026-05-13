@@ -38,7 +38,7 @@ class ThemeProvider extends ChangeNotifier {
     notifyListeners();
   }
 
-  // ================= LIGHT THEME =================
+  
 
   static ThemeData get lightTheme {
     return ThemeData(
@@ -134,7 +134,6 @@ class ThemeProvider extends ChangeNotifier {
     );
   }
 
-  // ================= DARK THEME =================
 
   static ThemeData get darkTheme {
     return ThemeData(

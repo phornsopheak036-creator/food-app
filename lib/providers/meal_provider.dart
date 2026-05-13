@@ -5,31 +5,31 @@ import '../services/meal_service.dart';
 class MealProvider extends ChangeNotifier {
   final MealService _service = MealService();
 
-  // Home state
+
   Meal? _randomMeal;
   List<Category> _categories = [];
   List<MealPreview> _featuredMeals = [];
   bool _homeLoading = false;
   String? _homeError;
 
-  // Category meals
+  
   List<MealPreview> _categoryMeals = [];
   String _selectedCategory = '';
   bool _categoryLoading = false;
 
-  // Search
+
   List<MealPreview> _searchResults = [];
   bool _searchLoading = false;
   String _searchQuery = '';
 
-  // Detail
+
   Meal? _selectedMeal;
   bool _detailLoading = false;
 
-  // Favorites
+
   List<MealPreview> _favorites = [];
 
-  // Getters
+
   Meal? get randomMeal => _randomMeal;
   List<Category> get categories => _categories;
   List<MealPreview> get featuredMeals => _featuredMeals;
@@ -45,7 +45,7 @@ class MealProvider extends ChangeNotifier {
   bool get detailLoading => _detailLoading;
   List<MealPreview> get favorites => _favorites;
 
-  // Load home data
+
   Future<void> loadHomeData() async {
     if (_homeLoading) return;
     _homeLoading = true;
@@ -76,7 +76,6 @@ class MealProvider extends ChangeNotifier {
     notifyListeners();
   }
 
-  // Load meals by category
   Future<void> loadMealsByCategory(String category, {bool silent = false}) async {
     _selectedCategory = category;
     if (!silent) {
@@ -90,7 +89,7 @@ class MealProvider extends ChangeNotifier {
     notifyListeners();
   }
 
-  // Search meals
+  
   Future<void> searchMeals(String query) async {
     _searchQuery = query;
     if (query.trim().isEmpty) {
@@ -107,7 +106,7 @@ class MealProvider extends ChangeNotifier {
     notifyListeners();
   }
 
-  // Load meal detail
+ 
   Future<void> loadMealDetail(String id) async {
     _detailLoading = true;
     _selectedMeal = null;
@@ -118,13 +117,13 @@ class MealProvider extends ChangeNotifier {
     notifyListeners();
   }
 
-  // Load new random meal
+
   Future<void> refreshRandomMeal() async {
     _randomMeal = await _service.getRandomMeal();
     notifyListeners();
   }
 
-  // Favorites management
+
   bool isFavorite(String id) => _favorites.any((m) => m.id == id);
 
   void toggleFavorite(MealPreview meal) {

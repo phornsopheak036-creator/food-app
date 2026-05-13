@@ -36,19 +36,19 @@ class AppConstants {
   ];
 
   static const Map<String, String> categoryEmojis = {
-    'Beef': '🥩',
-    'Chicken': '🍗',
-    'Dessert': '🍰',
-    'Lamb': '🍖',
-    'Miscellaneous': '🍽️',
-    'Pasta': '🍝',
-    'Pork': '🥓',
-    'Seafood': '🦞',
-    'Side': '🥗',
-    'Starter': '🥙',
-    'Vegan': '🌿',
-    'Vegetarian': '🥦',
-    'Breakfast': '🍳',
-    'Goat': '🐐',
+    'Beef': '',
+    'Chicken': '',
+    'Dessert': '',
+    'Lamb': '',
+    'Miscellaneous': '',
+    'Pasta': '',
+    'Pork': '',
+    'Seafood': '',
+    'Side': '',
+    'Starter': '',
+    'Vegan': '',
+    'Vegetarian': '',
+    'Breakfast': '',
+    'Goat': '',
   };
 }
